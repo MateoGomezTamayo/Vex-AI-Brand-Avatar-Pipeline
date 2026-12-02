@@ -1,0 +1,9 @@
+[
+  {"id": "hook", "pausa": 0.35, "frases": [["¿Tu marca tiene cara?", "pregunta"], ["Mira esto.", "remate"]]},
+  {"id": "intro", "pausa": 0.45, "frases": [["Soy Vex, el avatar de IA de Vextrum Labs. Yo soy la cara de esta marca.", "normal"]]},
+  {"id": "problema", "pausa": 0.45, "frases": [["La gente le compra a quien reconoce.", "dato"], ["Y un logo solo no habla, no explica, no saluda.", "normal"]]},
+  {"id": "solucion", "pausa": 0.45, "frases": [["Por eso diseñamos un personaje propio para tu marca, con tus colores y tu estilo.", "normal"]]},
+  {"id": "incluye", "pausa": 0.45, "frases": [["Le damos voz: la de tu equipo o una con licencia.", "normal"], ["Y te entregamos cuatro videos verticales, con animaciones y subtítulos, más una plantilla para seguir creando.", "dato"]]},
+  {"id": "control", "pausa": 0.45, "frases": [["Siempre dice que es un avatar de IA, y tú apruebas cada guion antes de publicar.", "remate"]]},
+  {"id": "cta", "frases": [["¿Le ponemos cara a tu marca?", "pregunta"], ["Escríbenos en vextrumlabs.com.", "remate"]]}
+]
