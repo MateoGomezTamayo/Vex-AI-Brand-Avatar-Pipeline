@@ -1,9 +1,9 @@
 [
-  {"id": "hook", "pausa": 0.35, "frases": [["¿Sabes cuánto puedes ahorrar este mes?", "pregunta"], ["Mira esto.", "remate"]]},
-  {"id": "intro", "pausa": 0.45, "frases": [["Soy Vex, el avatar de IA de Vextrum Labs, y te presento MyFinance.", "normal"]]},
-  {"id": "registro", "pausa": 0.45, "frases": [["Anotas un gasto en dos toques.", "normal"], ["Y los ingresos llegan solos desde las alertas del banco.", "dato"]]},
-  {"id": "caja", "pausa": 0.45, "frases": [["Ves lo que tienes para mover, cuenta por cuenta, y los pagos que vienen.", "normal"], ["También quién te debe y a quién le debes.", "normal"]]},
-  {"id": "asesor", "pausa": 0.45, "frases": [["Y el asesor te dice cuánto puedes ahorrar al mes.", "gancho"], ["Primero la tarjeta, luego tu fondo de emergencia.", "dato"]]},
-  {"id": "control", "pausa": 0.45, "frases": [["Es privada: solo tú entras y nadie más ve tus datos.", "remate"]]},
+  {"id": "frio", "pausa": 0.5, "frases": [["Día 1: llega la quincena.", "dato"], ["Día 5: ¿y la plata?", "pregunta"]]},
+  {"id": "giro", "pausa": 0.45, "frases": [["Tranqui, para eso está MyFinance.", "remate"]]},
+  {"id": "vex", "pausa": 0.4, "frases": [["Soy Vex, un avatar de IA, y te la muestro rapidito.", "normal"]]},
+  {"id": "registro", "pausa": 0.45, "frases": [["Anotas un gasto en dos toques.", "normal"], ["Y lo que te consignan llega solo, desde las alertas del banco.", "dato"]]},
+  {"id": "caja", "pausa": 0.45, "frases": [["Ves cuánto tienes para mover y qué pagos vienen, antes de que se te pasen.", "normal"], ["Y quién te debe plata.", "gancho"]]},
+  {"id": "asesor", "pausa": 0.45, "frases": [["Y lo mejor: un asesor que te dice cuánto puedes ahorrar.", "gancho"], ["Primero la tarjeta, después tu fondo de emergencia.", "dato"]]},
   {"id": "cta", "frases": [["¿Quieres una app así?", "pregunta"], ["Escríbenos en vextrumlabs.com.", "remate"]]}
 ]
