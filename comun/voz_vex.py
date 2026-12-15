@@ -1,11 +1,11 @@
 # Voz de Vex con entonación por frase (Edge TTS, gratis): cada frase del guion lleva un tono que cambia velocidad, tono y volumen.
 # guion.json: [{"id": "intro", "frases": [["¡Día dos automatizando procesos!", "gancho"], ["Hoy: inventario.", "remate"]]}, ...]
-import json, asyncio, subprocess, wave, pathlib, numpy as np, edge_tts
+import os, json, asyncio, subprocess, wave, pathlib, numpy as np, edge_tts
 from rutas import FF
-VOZ, SR = 'es-CO-GonzaloNeural', 24000
+VOZ, SR = os.environ.get('VEX_VOZ', 'es-CO-GonzaloNeural'), 24000  # otra voz por video: VEX_VOZ=<voz de Edge TTS>
 # La voz pareja (misma velocidad y tono en todo el texto) sonó más natural que la entonación por frase; ENTONACION = True la activa.
 ENTONACION = False
-PAREJA = ('+6%', '+8Hz', '+0%', 0.25)
+PAREJA = ('+6%', os.environ.get('VEX_TONO', '+8Hz'), '+0%', 0.25)
 TONOS = {  # (rate, pitch, volume, pausa después en s)
     'gancho':   ('+14%', '+16Hz', '+15%', 0.35),
     'pregunta': ('+6%',  '+22Hz', '+5%',  0.45),
@@ -28,7 +28,8 @@ async def sintetizar(texto, tono, mp3):
     return np.frombuffer(raw, np.int16), palabras
 
 async def generar(guion, tmp):
-    pista, palabras, secciones, t = [np.zeros(int(0.4 * SR), np.int16)], [], [], 0.4
+    t0 = float(os.environ.get('VEX_SILENCIO_INICIAL', '0.4'))  # más silencio al inicio = espacio para un gancho visual antes de hablar
+    pista, palabras, secciones, t = [np.zeros(int(t0 * SR), np.int16)], [], [], t0
     for i, s in enumerate(guion):
         inicio = t
         for j, (texto, tono) in enumerate(s['frases']):
